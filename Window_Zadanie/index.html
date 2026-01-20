@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Window_Zadanie</title>
+</head>
+<body>
+
+    <button onclick="openWindow()">Otwórz okno pomocy</button>
+
+    <script>
+        const wiek = prompt("Ile masz lat?");
+
+        if (wiek < 18) {
+            window.location.href = "https://www.google.pl";
+        }
+
+        function openWindow() {
+            window.open(
+                "https://www.google.pl",
+                "pomoc",
+                "width=400,height=400"
+            );
+        }
+
+        window.setInterval(() => {
+            console.log("Aktualna wysokość okna:", window.innerHeight);
+        }, 10000);
+    </script>
+
+</body>
+</html>
